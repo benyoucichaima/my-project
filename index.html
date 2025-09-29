@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="new project">
+   <meta name="keywords" content="new one ...">
+   <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+
+   <title>new project</title>
+
+   <style>
+      .marquee {  
+         display: inline-block;
+         white-space: nowrap;
+         animation: slide 6s linear infinite;
+         
+      }
+
+      @keyframes slide {
+         from {
+            transform: translateX(100%);
+         }
+         to {
+            transform: translateX(-100%);
+         }
+
+
+      }
+   </style>
+</head>
+<body >
+   <h1>Hello and welcome back to my project</h1>
+   <p class="marquee">هذه أول صفحة لي أفعلها بعد إتمام الكورس الخاص
+       بالويب دون اللجوء إلى التصميم 🎉</p>
+       <hr>
+       <br>
+       <form method="post" action="/register">
+
+         <div>
+         <label for="usr" > username</label>
+          <input id="usr" type="text" type="email" name="name "
+           placeholder="username or email" required >
+         </div>
+         
+
+         <br>
+
+         <div> 
+          <label  for="pass" > password</label  >
+          <input required id="pass" type="password"
+           minlength="8" placeholder="@h.2A$...." >
+         </div>
+         
+         <br> <br> 
+         
+
+          <input id="sen" type="submit" value="login">
+          <a href="Open_an_account.html" class="btn"
+          > Open a new account  </a> 
+          <br><br>
+
+         
+         
+          <button id="facebookBtn">Continue with Facebook</button>
+
+          <button id="googleBtn"> continue with google </button>
+
+         
+
+                                                      
+       </form>
+
+       <br><br> 
+
+
+          
+</body>
+</html>

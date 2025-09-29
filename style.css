@@ -1,0 +1,137 @@
+p{
+    color:#2e59d8;
+    size: 20px;
+    font-family: "Playpen Sans Arabic", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  text-align: center;
+    
+}
+#sen{
+    line-height: calc(2);
+    color: rgb(21, 51, 243);
+    margin: 10 auto ;
+    border: 2px solid rgb(52, 59, 241);  
+    padding: 10px 20px;      
+    border-radius: 10px;
+    display: block;
+    text-align: center;
+
+}
+
+input{
+    color: rgb(49, 98, 235);
+    background-position: 100%;
+
+    
+
+}
+h1{
+    font-style:oblique;
+    margin: 0 auto;
+   display: inline-block;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  margin-left: 50px ;
+  margin-right: 50px;
+  text-align: center;
+    
+}
+input{
+    border: 2px solid ;
+    padding: 10px 15px ;
+    border-radius: 5px ; 
+    display: block;
+    margin: 20px auto; 
+}
+ a{
+    display: block;
+   text-align: center;
+   cursor: pointer;
+   
+ }
+ body {
+  background-color: rgb(219, 236, 251);
+}
+
+
+
+section {
+  background-color:#380bee;
+}
+button{
+  margin: 20px auto;
+  border: 2px dashed  #0c14f1;    
+  padding: 15px 30px ;
+  border-radius: 10px ;
+  display: inline-block ;
+  display: flex;
+  background-color: #001aff;
+  color: white;
+  font-weight: 200;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+
+
+}
+#pass{
+  display: block;
+  border-radius: 10px;
+  padding:10px;
+}
+#usr 
+{
+  display: block;
+border-radius: 10px;
+padding: 10px;
+
+}
+div{
+  margin: 50px auto; 
+   display:inline;              /* يخليهم بجنب بعض */
+  justify-content: center;    /* يجيبوهم للوسط */
+  align-items:end;        /* وسط عمودي */
+  gap: 10px;                  /* مسافة بين النص والزر */
+  margin: 20px;
+  padding: 50px 100px 30px 70px;
+  
+  border-radius: 10px;
+ font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 
+ 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+  
+
+}
+.btn {
+  display: inline-block;     /* باش نقدر نتحكم فيه كيما الزر */
+  padding: 10px 20px;        /* المسافة الداخلية */
+  background-color: #001aff; /* لون الخلفية */
+  color: white;              /* لون النص */
+  text-decoration: none;     /* ننحي الخط تحت الرابط */
+  border-radius: 8px;        /* زوايا مدورة */
+  font-weight: bold;
+  transition: 0.3s;          /* تأثير عند التمرير */
+  margin: 10px auto; 
+  flex-direction: column; /* يخلي الأزرار واحد تحت واحد */
+
+  
+  
+ 
+  align-items: center;    /* في الوسط أفقياً */
+  margin-top: 20px;
+ 
+
+}
+
+.btn:hover {
+  background-color: #2203ed; /* لون مختلف عند التمرير */
+  transform:scale(1.5s)  ;
+  
+}
+
+
+
+
+

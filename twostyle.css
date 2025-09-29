@@ -1,0 +1,112 @@
+h1
+{
+font-style:oblique;
+    margin: 0 auto;
+    margin-top: 10%;
+    margin-left: 70px;
+    margin-right: 70px;
+    text-align: center;
+}
+#name{
+    padding: 10px 20px ;
+    bottom: 2px;
+    padding-block: 8px 10px;
+    display: block;
+    border: 2px solid rgb(0, 42, 255) ;
+    border-radius: 10px;
+     margin: 10px auto;
+    
+}
+#last{
+    padding: 10px 20px ;
+    bottom: 2px;
+    padding-block: 8px 10px ;
+    display: block;
+    border: 2px solid rgb(38, 0, 255);
+    border-radius:10px  ;
+     margin: 10px auto;
+
+}
+#usr{
+    padding: 10px 20px ;
+    bottom: auto;
+    padding-block: 8px 10px ;
+    display: block;
+    border: 2px solid rgb(38, 0, 255);
+    border-radius: 10px;
+     margin: 10px auto;
+
+}
+#email{
+    padding: 10px 20px ;
+    bottom: auto;
+    padding-block:8px 10px  ;
+    display: block;
+    border: 2px solid rgb(17, 0, 255);
+    border-radius: 10px ;
+    margin: 10px auto;
+}
+#pass 
+{
+    padding: 10px 20px ;
+    margin: 10px auto;
+    padding-block: 8px 10px ;
+    display: block;
+    border: 2px solid rgb(30, 0, 255);
+    border-radius: 10px ;
+
+}
+
+#confirm 
+{
+    padding: 10px 20px ;
+     margin: 10px auto;
+    padding-block: 8px 10px;
+    display: block;
+    border: 2px solid rgb(0, 26, 255);
+    border-radius: 10px;
+
+}
+label
+{
+     
+      font-weight: bold;
+     
+     padding: 10px;
+   
+    border-radius: 10px;
+}
+
+p{
+    font-family: 'Franklin Gothic Medium',
+     'Arial Narrow', Arial, sans-serif;
+    
+    
+}
+#log 
+{
+    line-height: calc(2);
+    color: rgb(64, 16, 221);
+    margin: 0 auto ;
+    border: 2px solid rgb(31, 14, 162);  
+    padding: 10px 25px;      
+    border-radius: 8px;
+    display: block;
+}
+
+button{
+    line-height: calc(2);
+    color: rgb(42, 15, 163);
+    margin:0 auto ;
+    border: 2px dashed rgb(25, 0, 255);  
+    padding: 10px 20px;      
+    border-radius: 10px;
+    display: block;
+    cursor: pointer;
+    margin: 20px auto; 
+}
+body
+{
+    background-color: rgb(219, 236, 251);
+}
+
